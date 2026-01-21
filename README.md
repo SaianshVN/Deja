@@ -1,2 +1,2 @@
 # Deja
-A command history tool for quick reference to recently used commands within the Linux terminal
+A very basic command history tool for quick reference to recently used commands within the Linux terminal
